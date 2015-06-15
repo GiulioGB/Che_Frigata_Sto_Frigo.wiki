@@ -1,10 +1,10 @@
 **COMPONENTI GRUPPO:**
 
-Ballabio Giulio (capo progetto) , Pellizzer Luca  , Castelli Francesco , Molteni Nicholas.
+Ballabio Giulio (Capo progetto) , Pellizzer Luca  , Castelli Francesco (Vice) , Molteni Nicholas.
 
 **STRUTTURA PROGETTO**
 
-Interfaccia MFC -> C++ C# 
+Interfaccia in MFC preferibile in C# 
 file frigo.csv --> CODICE;NOME;SCADENZA;..... (esattamente ciò che viene letto dal QR)
 file ListaDellaSpesa.csv --> contiene gli elementi che non sono presenti nel frigo e che si devono dunque comprare.
 file whishList.csv   -->  NOME; QTàMINIMA   (elenco delle cose che devono essere presenti in frigo...altrimenti scatta l'allarme)
